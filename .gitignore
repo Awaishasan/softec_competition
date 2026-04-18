@@ -1,4 +1,12 @@
-# Miscellaneous
+build/
+.dart_tool/
+.packages
+.pub/
+ios/Pods/
+android/.gradle/
+android/local.properties
+*.log
+*.keystore# Miscellaneous
 *.class
 *.log
 *.pyc
