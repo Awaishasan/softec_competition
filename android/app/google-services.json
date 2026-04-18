@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "515261989900",
+    "project_id": "fluttermyapp-a9e42",
+    "storage_bucket": "fluttermyapp-a9e42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515261989900:android:6fd5dfd19e25b7bbcd9a29",
+        "android_client_info": {
+          "package_name": "com.example.food_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVDrQ3-PZ3R7A4XYxqPuWdOLYAoHPMBSI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515261989900:android:f22f61676c8fcba3cd9a29",
+        "android_client_info": {
+          "package_name": "com.example.softec_competition_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVDrQ3-PZ3R7A4XYxqPuWdOLYAoHPMBSI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
